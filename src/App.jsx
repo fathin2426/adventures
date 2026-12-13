@@ -243,6 +243,80 @@ function Packages() {
     </section>
   );
 }
+function Testimonials() {
+  return (
+    <section className="testimonials">
+      <div className="section-heading">
+        <p>TRAVELER STORIES</p>
+        <h2>What Our Travelers Say</h2>
+      </div>
+
+      <div className="testimonial-grid">
+
+        <div className="testimonial-card">
+          <div className="stars">★★★★★</div>
+          <p>
+            "Roam made our vacation absolutely amazing!
+            Everything was perfectly organized, and
+            every destination was beautiful."
+          </p>
+
+          <div className="reviewer">
+            <img
+              src="https://i.pravatar.cc/100?img=47"
+              alt="Sarah"
+            />
+            <div>
+              <h4>Sarah Johnson</h4>
+              <span>Travel Enthusiast</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="testimonial-card">
+          <div className="stars">★★★★★</div>
+          <p>
+            "The entire experience was smooth and
+            enjoyable. Their team helped us discover
+            places we will never forget."
+          </p>
+
+          <div className="reviewer">
+            <img
+              src="https://i.pravatar.cc/100?img=12"
+              alt="David"
+            />
+            <div>
+              <h4>David Miller</h4>
+              <span>Adventure Lover</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="testimonial-card">
+          <div className="stars">★★★★★</div>
+          <p>
+            "Excellent service, wonderful destinations,
+            and affordable packages. I would definitely
+            recommend Roam to everyone!"
+          </p>
+
+          <div className="reviewer">
+            <img
+              src="https://i.pravatar.cc/100?img=44"
+              alt="Emily"
+            />
+            <div>
+              <h4>Emily Wilson</h4>
+              <span>Solo Traveler</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
 
 function App() {
   return (
@@ -253,6 +327,7 @@ function App() {
       <About />
       <WhyChooseUs />
       <Packages />
+      <Testimonials />
     </>
   );
 }
