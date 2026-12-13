@@ -1,122 +1,96 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import './App.css';
 
-function App() {
-  const [count, setCount] = useState(0)
-
+function Navbar() {
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <nav className="navbar">
+      <h2 className="logo">roam<span>.</span></h2>
 
-      <div className="ticks"></div>
+      <div className="nav-links">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <button className="nav-btn">Book a Trip</button>
+    </nav>
+  );
 }
 
-export default App
+function Hero() {
+  return (
+    <section className="hero" id="home">
+      <div className="hero-content">
+        <p className="hero-tag">DISCOVER THE WORLD</p>
+
+        <h1>
+          Explore the world,
+          <br />
+          <span>one journey</span> at a time.
+        </h1>
+
+        <p className="hero-description">
+          Discover breathtaking destinations, experience new cultures,
+          and create memories that last forever.
+        </p>
+
+        <button className="primary-btn">
+          Explore Destinations →
+        </button>
+      </div>
+    </section>
+  );
+}
+
+function Destinations() {
+  return (
+    <section className="destinations" id="destinations">
+      <div className="section-heading">
+        <p>EXPLORE PLACES</p>
+        <h2>Popular Destinations</h2>
+      </div>
+
+      <div className="destination-grid">
+        <div className="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+            alt="Italy"
+          />
+          <h3>Italy</h3>
+          <p>Experience beautiful coastal towns.</p>
+        </div>
+
+        <div className="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc"
+            alt="Japan"
+          />
+          <h3>Japan</h3>
+          <p>Discover tradition and modern culture.</p>
+        </div>
+
+        <div className="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+            alt="Switzerland"
+          />
+          <h3>Switzerland</h3>
+          <p>Explore mountains and peaceful landscapes.</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <Destinations />
+    </>
+  );
+}
+
+export default App;
