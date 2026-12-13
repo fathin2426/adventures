@@ -310,3 +310,65 @@ body {
     gap: 20px;
   }
 }
+/* Why Choose Us Section */
+
+.why-us {
+  padding: 90px 10%;
+  background: #ffffff;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 35px 22px;
+  text-align: center;
+  background: #f8faf7;
+  border-radius: 15px;
+  transition: 0.3s;
+  border-bottom: 3px solid transparent;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  border-bottom: 3px solid #e9a23b;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  color: #18352d;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-us {
+    padding: 65px 7%;
+  }
+}
