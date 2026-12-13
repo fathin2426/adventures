@@ -317,6 +317,82 @@ function Testimonials() {
     </section>
   );
 }
+function Contact() {
+  return (
+    <section className="contact" id="contact">
+      <div className="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Let's Plan Your Next Adventure</h2>
+      </div>
+
+      <div className="contact-container">
+
+        <div className="contact-info">
+          <h3>Start Your Journey With Us</h3>
+
+          <p>
+            Have questions about your next trip?
+            Contact us and let us help you plan
+            an unforgettable experience.
+          </p>
+
+          <div className="contact-detail">
+            <span>📍</span>
+            <div>
+              <h4>Our Location</h4>
+              <p>Chennai, Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div className="contact-detail">
+            <span>📧</span>
+            <div>
+              <h4>Email Us</h4>
+              <p>hello@roamtravel.com</p>
+            </div>
+          </div>
+
+          <div className="contact-detail">
+            <span>📞</span>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+        </div>
+
+        <form className="contact-form">
+          <input
+            type="text"
+            placeholder="Your Name"
+            required
+          />
+
+          <input
+            type="email"
+            placeholder="Your Email"
+            required
+          />
+
+          <input
+            type="text"
+            placeholder="Subject"
+            required
+          />
+
+          <textarea
+            placeholder="Tell us about your travel plans..."
+            rows="5"
+            required
+          ></textarea>
+
+          <button type="submit">Send Message →</button>
+        </form>
+
+      </div>
+    </section>
+  );
+}
 
 function App() {
   return (
@@ -328,6 +404,7 @@ function App() {
       <WhyChooseUs />
       <Packages />
       <Testimonials />
+      <Contact/>
     </>
   );
 }
