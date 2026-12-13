@@ -452,8 +452,8 @@ function App() {
       <WhyChooseUs />
       <Packages />
       <Testimonials />
-      <Contact/>
-      <Footer/>
+      <Contact />
+      <Footer />
     </>
   );
 }
