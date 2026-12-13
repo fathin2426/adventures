@@ -178,6 +178,71 @@ function WhyChooseUs() {
     </section>
   );
 }
+function Packages() {
+  return (
+    <section className="packages" id="packages">
+      <div className="section-heading">
+        <p>CHOOSE YOUR EXPERIENCE</p>
+        <h2>Popular Travel Packages</h2>
+      </div>
+
+      <div className="package-grid">
+
+        <div className="package-card">
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+            alt="Mountain adventure"
+          />
+
+          <div className="package-info">
+            <span>5 Days / 4 Nights</span>
+            <h3>Mountain Escape</h3>
+            <p>Enjoy peaceful mountain views and exciting adventures.</p>
+            <div className="package-bottom">
+              <h4>$499 <small>/ person</small></h4>
+              <button>Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div className="package-card">
+          <img
+            src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+            alt="Beach vacation"
+          />
+
+          <div className="package-info">
+            <span>4 Days / 3 Nights</span>
+            <h3>Tropical Paradise</h3>
+            <p>Relax on beautiful beaches and enjoy crystal-clear waters.</p>
+            <div className="package-bottom">
+              <h4>$399 <small>/ person</small></h4>
+              <button>Explore</button>
+            </div>
+          </div>
+        </div>
+
+        <div className="package-card">
+          <img
+            src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+            alt="European vacation"
+          />
+
+          <div className="package-info">
+            <span>7 Days / 6 Nights</span>
+            <h3>European Adventure</h3>
+            <p>Discover beautiful cities, architecture and culture.</p>
+            <div className="package-bottom">
+              <h4>$699 <small>/ person</small></h4>
+              <button>Explore</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
 
 function App() {
   return (
@@ -187,6 +252,7 @@ function App() {
       <Destinations />
       <About />
       <WhyChooseUs />
+      <Packages />
     </>
   );
 }
