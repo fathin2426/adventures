@@ -82,6 +82,54 @@ function Destinations() {
     </section>
   );
 }
+function About() {
+  return (
+    <section className="about" id="about">
+      <div className="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+          alt="Beautiful mountain destination"
+        />
+      </div>
+
+      <div className="about-content">
+        <p className="about-tag">ABOUT ROAM</p>
+
+        <h2>
+          Making your travel dreams a beautiful reality.
+        </h2>
+
+        <p>
+          At Roam, we believe every journey tells a story.
+          Our mission is to help travelers explore amazing
+          destinations and experience unforgettable moments.
+        </p>
+
+        <p>
+          From peaceful mountain escapes to exciting city
+          adventures, we make every trip special.
+        </p>
+
+        <div className="about-stats">
+          <div>
+            <h3>10+</h3>
+            <span>Years Experience</span>
+          </div>
+
+          <div>
+            <h3>50+</h3>
+            <span>Destinations</span>
+          </div>
+
+          <div>
+            <h3>5K+</h3>
+            <span>Happy Travelers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 function App() {
   return (
@@ -89,6 +137,7 @@ function App() {
       <Navbar />
       <Hero />
       <Destinations />
+      <About />
     </>
   );
 }
