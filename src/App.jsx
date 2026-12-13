@@ -393,7 +393,55 @@ function Contact() {
     </section>
   );
 }
+function Footer() {
+  return (
+    <footer className="footer">
+      <div className="footer-container">
 
+        <div className="footer-about">
+          <h2 className="footer-logo">roam<span>.</span></h2>
+
+          <p>
+            Explore the world with us. Discover new places,
+            create unforgettable memories, and make every
+            journey meaningful.
+          </p>
+        </div>
+
+        <div className="footer-links">
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About Us</a>
+        </div>
+
+        <div className="footer-links">
+          <h3>Support</h3>
+          <a href="#contact">Contact Us</a>
+          <a href="#contact">Help Center</a>
+          <a href="#contact">FAQs</a>
+          <a href="#contact">Privacy Policy</a>
+        </div>
+
+        <div className="footer-social">
+          <h3>Follow Us</h3>
+          <div className="social-icons">
+            <a href="#home">Instagram</a>
+            <a href="#home">Facebook</a>
+            <a href="#home">Twitter</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div className="footer-bottom">
+        <p>© 2026 Roam Travel. All Rights Reserved.</p>
+        <p>Made with ❤️ for travel lovers.</p>
+      </div>
+    </footer>
+  );
+}
 function App() {
   return (
     <>
@@ -405,6 +453,7 @@ function App() {
       <Packages />
       <Testimonials />
       <Contact/>
+      <Footer/>
     </>
   );
 }
