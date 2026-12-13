@@ -130,6 +130,54 @@ function About() {
     </section>
   );
 }
+function WhyChooseUs() {
+  return (
+    <section className="why-us">
+      <div className="section-heading">
+        <p>WHY TRAVEL WITH US</p>
+        <h2>Your Journey, Our Priority</h2>
+      </div>
+
+      <div className="features-grid">
+        <div className="feature-card">
+          <div className="feature-icon">✈️</div>
+          <h3>Easy Booking</h3>
+          <p>
+            Book your dream vacation easily with our
+            simple and hassle-free booking process.
+          </p>
+        </div>
+
+        <div className="feature-card">
+          <div className="feature-icon">🌍</div>
+          <h3>Best Destinations</h3>
+          <p>
+            Explore amazing destinations and discover
+            beautiful places around the world.
+          </p>
+        </div>
+
+        <div className="feature-card">
+          <div className="feature-icon">💰</div>
+          <h3>Affordable Prices</h3>
+          <p>
+            Enjoy unforgettable travel experiences
+            without spending beyond your budget.
+          </p>
+        </div>
+
+        <div className="feature-card">
+          <div className="feature-icon">🤝</div>
+          <h3>24/7 Support</h3>
+          <p>
+            Our friendly travel team is always ready
+            to help you throughout your journey.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 function App() {
   return (
@@ -138,6 +186,7 @@ function App() {
       <Hero />
       <Destinations />
       <About />
+      <WhyChooseUs />
     </>
   );
 }
